@@ -1,0 +1,31 @@
+# Сборка и зависимости
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.jar
+*.war
+*.ear
+*.class
+
+# Логи (генерируются приложением; в репозитории можно оставить пустую папку или пример)
+log/*.log
+log/*.gz
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# Окружение и секреты
+.env
+.env.local
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Elasticsearch data (опционально: раскомментировать, если не выкладывать данные в репозиторий)
+# elasticsearch-data/
